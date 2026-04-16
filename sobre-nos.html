@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <title>Sobre Nós</title>
+    <link rel="icon" href="./images/Logo.png">
+    <link href="style.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2&family=Chewy&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <main class="container-fluid">
+        <div class="row">
+            <nav class="col-2 overflow-hidden bg-menu vh-100">
+                <a href="index.html">
+                    <img src="./images/Logo.png" class="w-100 mt-3" alt="pica-pau">
+                </a>
+                <div class="m-3">
+                    <ul class="list-unstyled">
+                        <li class="menu-item"><a class="menu-texto" href="index.html">Home</a></li>
+                        <li class="menu-item"><a class="menu-texto" href="personagens.html">Personagens</a></li>
+                        <li class="menu-item"><a class="menu-texto" href="galeria.html">Galeria</a></li>
+                        <li class="menu-item"><a class="menu-texto" href="timeline.html">Timeline</a></li>
+                        <li class="menu-item">
+                            <a class="menu-texto" href="#" data-bs-toggle="modal" data-bs-target="#modalSobreNos">Sobre
+                                nós</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            <div class="col-10 bg-conteudo vh-100">
+                <div class="container">
+                    <div class="col bg-transparente">
+                        <div class="row-sm-2 titulo barra-titulo p-2">
+                            <!-- <h1>Sobre nos</h1> -->
+                        </div>
+                        <div class="row barra-conteudo overflow-auto p-5 ">
+                            <div class="col img">
+                                <div class="row">
+                                    <div class="p text">
+                                        <img src="images/images S.N/Milena.png" alt="Milena"
+                                            class="float-start m-2 img">
+                                        <br><br><br>
+                                        <h4 id="Milena"><strong>Milena Beatriz de Souza</strong></h4>
+                                        <p class="p text">
+                                            Tem 21 anos e está cursando Análise e Desenvolvimento de Sistemas (ADS) no
+                                            5º período. Ficou responsável pelo front-end do site, desenvolvendo na IDE
+                                            Visual Studio Code (VSCode), utilizando HTML e CSS puro.
+                                        </p><br><br><br>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col">
+                                        <div class="p text">
+                                            <img src="images/images S.N/Lara.png" alt="Lara"
+                                                class="float-end img"><br><br><br>
+                                            <h4 id="Lara"><strong>Lara Maria Saldanha de Souza</strong>
+                                            </h4>
+                                            <p class="p text">
+                                                Tem 20 anos e está cursando Análise e Desenvolvimento de Sistemas (ADS)
+                                                no 5º período. Ficou responsável pela documentação do projeto,
+                                                garantindo o registro organizado e detalhado de todas as etapas do
+                                                desenvolvimento.
+                                            </p><br>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col">
+                                        <img src="images/images S.N/Mayara.png" alt="Mayara"
+                                            class="float-start m-2 img"><br><br><br>
+                                        <h4 id="Mayara"><strong>Mayara Kozete do Nascimento</strong></h4>
+                                        <p class="p text">
+                                            Tem 20 anos e está cursando Análise e Desenvolvimento de Sistemas (ADS) no
+                                            5º período. Ficou responsável pela interface do site, atuando no design,
+                                            prototipagem e layout, além de documentar os ícones, botões, páginas, fontes
+                                            e cores utilizadas.
+                                        </p>
+                                    </div>
+                                </div><br>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="modalSobreNos" tabindex="-1" aria-labelledby="modalSobreNosLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalSobreNosLabel">Sobre Nós</h5>
+                    <button type="button" class="btn-close button" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>O projeto “Universo Pica-pau” começou em 2023, no 2° período da Faculdade Senac Portão na matéria
+                        de “Introdução ao Desenvolvimento Web”. Com o aprendizado de HTML e CSS pelo “notepad++”,
+                        conseguimos elaborar uma estrutura de um site de informações sobre o desenho “O Pica-Pau”, com
+                        sua risada inconfundível e seu jeito travesso, é um dos personagens mais icônicos e amados da
+                        animação mundial. As telas de criação contém as informações como: “Home Page”, “Personagens”,
+                        “Galeria”, “TimeLine” e “Sobre nós".</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script para abrir a modal automaticamente 1x por sessão -->
+    <script>
+        window.addEventListener('load', function () {
+            if (!sessionStorage.getItem('modalExibida')) {
+                var modal = new bootstrap.Modal(document.getElementById('modalSobreNos'));
+                modal.show();
+                sessionStorage.setItem('modalExibida', 'true');
+            }
+        });
+    </script>
+</body>
+
+</html>
